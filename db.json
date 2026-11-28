@@ -1,0 +1,123 @@
+
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "teja",
+      "email": "teja@gmail.com",
+      "password": "@123",
+      "role": "user"
+    },
+    {
+      "id": "qG4RoHF0AyI",
+      "name": "Vishalakshi Gottapu",
+      "email": "vishalakshigottapu@gmail.com",
+      "password": "admin",
+      "role": "admin"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "1",
+      "title": "Python Developer",
+      "company": "Infosys",
+      "location": "Hyderabad",
+      "type": "Full Time",
+      "experience": "0-2 Years",
+      "salary": "3-5 LPA",
+      "description": "Looking for a Python Developer with knowledge of Python programming, SQL, Django and REST APIs."
+    },
+    {
+      "id": "2",
+      "title": "Frontend Developer",
+      "company": "TCS",
+      "location": "Bangalore",
+      "type": "Full Time",
+      "experience": "0-1 Years",
+      "salary": "3-4 LPA",
+      "description": "We are looking for a frontend developer with knowledge of HTML, CSS, JavaScript and React."
+    },
+    {
+      "id": "3",
+      "title": "Java Developer",
+      "company": "Wipro",
+      "location": "Chennai",
+      "type": "Full Time",
+      "experience": "1-2 Years",
+      "salary": "4-6 LPA",
+      "description": "Candidates should have knowledge of Java, OOP concepts, Spring Boot and MySQL."
+    },
+    {
+      "id": "4",
+      "title": "Data Analyst",
+      "company": "Accenture",
+      "location": "Hyderabad",
+      "type": "Full Time",
+      "experience": "0-2 Years",
+      "salary": "4-5 LPA",
+      "description": "Looking for a Data Analyst with skills in Python, SQL, Excel and data visualization."
+    },
+    {
+      "id": "5",
+      "title": "Machine Learning Intern",
+      "company": "Google",
+      "location": "Bangalore",
+      "type": "Internship",
+      "experience": "Fresher",
+      "salary": "15,000 per month",
+      "description": "Work on machine learning projects and gain practical experience in Python, data analysis and ML algorithms."
+    },
+    {
+      "id": "6",
+      "title": "Full Stack Developer",
+      "company": "Tech Mahindra",
+      "location": "Pune",
+      "type": "Full Time",
+      "experience": "0-2 Years",
+      "salary": "3-6 LPA",
+      "description": "Candidates should know HTML, CSS, JavaScript, React, Python and database management."
+    },
+    {
+      "id": "7",
+      "title": "Software Tester",
+      "company": "Capgemini",
+      "location": "Mumbai",
+      "type": "Full Time",
+      "experience": "0-1 Years",
+      "salary": "3-4 LPA",
+      "description": "Looking for a software tester with knowledge of manual testing, test cases and basic automation."
+    },
+    {
+      "id": "8",
+      "title": "SQL Developer",
+      "company": "Cognizant",
+      "location": "Hyderabad",
+      "type": "Full Time",
+      "experience": "0-2 Years",
+      "salary": "3-5 LPA",
+      "description": "Candidates should have knowledge of MySQL, SQL queries, joins, stored procedures and database design."
+    },
+    {
+      "id": "9",
+      "title": "Web Developer Intern",
+      "company": "Amazon",
+      "location": "Chennai",
+      "type": "Internship",
+      "experience": "Fresher",
+      "salary": "20,000 per month",
+      "description": "An opportunity for freshers to work on web development projects using HTML, CSS, JavaScript and React."
+    },
+    {
+      "id": "10",
+      "title": "Junior Python Developer",
+      "company": "IBM",
+      "location": "Visakhapatnam",
+      "type": "Full Time",
+      "experience": "Fresher",
+      "salary": "3-4 LPA",
+      "description": "Looking for freshers with basic Python programming, SQL, problem-solving and logical thinking skills."
+    }
+  ],
+  "applications": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
